@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Camera Body (Rounded Corners, Centered around 54,58) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,42 h48 a6,6 0 0 1 6,6 v24 a6,6 0 0 1 -6,6 h-48 a6,6 0 0 1 -6,-6 v-24 a6,6 0 0 1 6,-6 z" />
+        
+    <!-- Top Hotshoe Prism -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M48,42 h12 l-3,-6 h-6 z" />
+        
+    <!-- Shutter Button (Gold accent) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M34,38 h8 v4 h-8 z" />
+        
+    <!-- Lens Outer Ring -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M54,60 m-12,0 a12,12 0 1,1 24,0 a12,12 0 1,1 -24,0" />
+
+    <!-- Lens Inner Glass -->
+    <path
+        android:fillColor="#0288D1"
+        android:pathData="M54,60 m-8,0 a8,8 0 1,1 16,0 a8,8 0 1,1 -16,0" />
+
+    <!-- Pin Drop Silhouette (Vibrant Red) at Top-Right of Camera body (Centered at 76, 38) -->
+    <path
+        android:fillColor="#FF1744"
+        android:pathData="M76,24 c-4.4,0 -8,3.6 -8,8 c0,5.5 8,12 8,12 s8,-6.5 8,-12 c0,-4.4 -3.6,-8 -8,-8 z" />
+        
+    <!-- Pin Core Center hole -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M76,32 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0" />
+        
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "M+ Gallery",
+  "description": "A smart gallery app that automatically organizes photos by location and date.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
